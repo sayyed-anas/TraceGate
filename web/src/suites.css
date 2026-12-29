@@ -1,0 +1,628 @@
+.suitePage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space);
+}
+.suitePage header {
+  margin-bottom: 6px;
+}
+.starters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.starters .card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 26px;
+  gap: 14px;
+  white-space: normal;
+}
+.starters .card:hover {
+  border-color: #bcb3fb;
+  box-shadow: 0 4px 14px #7057e612;
+}
+.starterArt {
+  display: grid;
+  place-items: center;
+  height: 44px;
+  width: 44px;
+  border-radius: 12px;
+  background: var(--light);
+  color: var(--violet);
+  margin-bottom: 8px;
+}
+.starterArt svg {
+  height: 23px;
+  width: 23px;
+}
+.starterArt.mint {
+  background: #e6faf2;
+  color: #13785f;
+}
+.starterArt.gray {
+  background: #e8f1ff;
+  color: #3667af;
+}
+.starters p {
+  font-weight: 410;
+  font-size: 13.5px;
+}
+.starters .link {
+  margin-top: auto;
+  padding-top: 14px;
+}
+.suiteNav,
+.suiteNav > div,
+.caseTools,
+.suiteSecret,
+.caseMain,
+.caseLine,
+.caseResult,
+.suiteTotals,
+.reportLine,
+.authBar,
+.authBar > div,
+.suiteTargetTop,
+.connectionHost,
+.suiteAddress,
+.choices {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.suiteNav > div {
+  flex: 1;
+  min-width: 0;
+}
+.suiteNav > div > svg {
+  color: var(--violet);
+  height: 22px;
+  width: 22px;
+}
+.suiteNav select {
+  font-weight: 610;
+  font-size: 16px;
+  letter-spacing: -0.35px;
+  max-width: 390px;
+  text-overflow: ellipsis;
+}
+.suiteTarget {
+  padding: 22px;
+}
+.suiteTargetTop {
+  justify-content: space-between;
+}
+.suiteTargetTop > .btn {
+  min-width: 118px;
+}
+.suiteTargetTop > div {
+  min-width: 0;
+}
+.suiteTargetTop .row {
+  color: var(--muted);
+  font-size: 12.5px;
+  flex-wrap: wrap;
+}
+.suiteAddress {
+  margin-top: 10px;
+}
+.suiteAddress b {
+  color: var(--green);
+  font-size: 12px;
+}
+.suiteAddress code {
+  font-size: 14px;
+}
+.suiteSecret {
+  margin-top: 15px;
+  color: var(--sub);
+}
+.suiteSecret input {
+  font-size: 13px;
+  max-width: 420px;
+}
+.authBar,
+.connectionHost {
+  font-size: 13px;
+  font-weight: 540;
+  padding: 12px 14px;
+  border-radius: 9px;
+  background: #f3f2ff;
+  color: #4d42aa;
+  justify-content: space-between;
+  overflow-wrap: anywhere;
+}
+.connectionHost {
+  justify-content: flex-start;
+}
+.authBar button,
+.liveSettings button {
+  flex-shrink: 0;
+}
+.suiteTarget .authBar {
+  margin-top: 16px;
+}
+.liveSettings {
+  padding: 14px 20px;
+}
+.liveSettings .hint {
+  margin: 0;
+}
+.liveSettings .authBar {
+  margin-bottom: 12px;
+}
+.suiteStats {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.suiteTotals {
+  font-size: 13px;
+  flex-wrap: wrap;
+  color: var(--muted);
+  gap: 10px 21px;
+}
+.suiteTotals strong {
+  font-size: 16px;
+  letter-spacing: -0.35px;
+  color: var(--ink);
+}
+.elapsed {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  margin-left: auto;
+}
+.elapsed svg {
+  width: 15px;
+}
+.outcomeBar {
+  display: flex;
+  margin-top: 12px;
+  overflow: hidden;
+  background: #eff0f6;
+  height: 7px;
+  border-radius: 8px;
+}
+.outcomeBar .passed {
+  background: #16ae85;
+}
+.outcomeBar .failed {
+  background: #dd4966;
+}
+.outcomeBar .error {
+  background: #dc9843;
+}
+.outcomeBar .skipped {
+  background: #c9ccdb;
+}
+.casesCard,
+.suiteReports {
+  overflow: hidden;
+}
+.caseLine,
+.reportLine {
+  padding: 0 19px;
+  border-bottom: 1px solid var(--line);
+}
+.caseLine:last-child,
+.reportLine:last-child {
+  border-bottom: 0;
+}
+.caseLine:hover,
+.reportLine:hover {
+  background: #fafaff;
+}
+.caseMain {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1.12fr) minmax(0, 1fr) 105px;
+  gap: 14px;
+  flex: 1;
+  text-align: left;
+  min-height: 78px;
+}
+.caseText,
+.caseExpect {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+.caseMain b,
+.caseMain span span:not(.badge) {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.caseMain span span:not(.badge),
+.reportLine span:not(.badge) {
+  font-size: 12.5px;
+  color: var(--muted);
+  font-weight: 420;
+}
+.caseNumber {
+  font: 500 12px var(--mono);
+  background: #f3f2ff;
+  color: #6252c9;
+  padding: 7px 6px;
+  border-radius: 7px;
+  text-align: center;
+}
+.caseExpect b {
+  font-size: 13px;
+  font-weight: 500;
+}
+.caseTools {
+  gap: 1px;
+  border-left: 1px solid var(--line);
+  padding-left: 10px;
+}
+.caseTools svg {
+  width: 15px;
+  height: 15px;
+}
+.caseResult {
+  justify-content: flex-end;
+  gap: 4px;
+}
+.caseResult > svg:not(.spin),
+.reportLine > svg {
+  width: 14px;
+  color: #9b9fb5;
+}
+.badge.skipped {
+  background: #eceef4;
+  color: #575e7b;
+}
+.reportLine {
+  min-height: 54px;
+  width: 100%;
+  font-size: 13px;
+  text-align: left;
+  gap: 22px;
+}
+.reportLine b {
+  margin-right: auto;
+  font-weight: 550;
+  overflow-wrap: anywhere;
+}
+.reportTop {
+  color: var(--muted);
+  font-size: 13px;
+}
+.suiteForm,
+.connectForm {
+  display: grid;
+  gap: 15px;
+}
+.suiteForm label + label,
+.connectForm label + label,
+.suiteForm .hint,
+.suiteForm .actions,
+.connectForm .actions {
+  margin-top: 0;
+}
+.suiteForm textarea:not(.editor textarea) {
+  resize: vertical;
+  font-family: inherit;
+  font-size: 14px;
+}
+.suiteForm > div,
+.suiteForm label {
+  min-width: 0;
+}
+.choices {
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.choices .btn {
+  font-size: 12.5px;
+  padding: 0 10px;
+  height: 35px;
+}
+.connectForm p {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.connectForm > .link {
+  justify-self: start;
+}
+.suiteForm .assertion {
+  font-size: 13px;
+}
+@media (max-width: 1120px) {
+  .caseMain {
+    grid-template-columns: 30px minmax(0, 1fr) minmax(0, 0.8fr) 90px;
+  }
+  .caseLine {
+    padding: 0 13px;
+    gap: 8px;
+  }
+  .caseTools {
+    padding-left: 8px;
+  }
+  .starters .card {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .starters {
+    grid-template-columns: 1fr;
+  }
+  .starters .card {
+    gap: 9px;
+  }
+  .starterArt {
+    margin: 0;
+  }
+  .starters .link {
+    padding: 0;
+  }
+  .suiteNav {
+    gap: 6px;
+  }
+  .suiteNav select {
+    font-size: 14px;
+  }
+  .suiteNav > div > svg {
+    display: none;
+  }
+  .suiteNav .btn {
+    padding: 0 10px;
+  }
+  .suiteTarget {
+    padding: 16px;
+  }
+  .suiteTargetTop,
+  .authBar,
+  .liveSettings > .row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .authBar,
+  .connectionHost {
+    font-size: 12px;
+  }
+  .caseLine {
+    display: block;
+    padding: 10px 15px;
+  }
+  .caseMain {
+    width: 100%;
+    grid-template-columns: 26px minmax(0, 1fr) auto;
+    gap: 7px;
+  }
+  .caseNumber {
+    font-size: 11px;
+    padding: 6px 3px;
+  }
+  .caseExpect {
+    grid-column: 2/-1;
+    display: flex;
+    gap: 8px;
+  }
+  .caseExpect b {
+    flex-shrink: 0;
+    font-size: 12px;
+  }
+  .caseResult {
+    grid-area: 1/3;
+  }
+  .caseTools {
+    justify-content: flex-end;
+    gap: 10px;
+    border: none;
+    padding: 0;
+    margin-top: 4px;
+  }
+  .reportLine {
+    padding: 10px 12px;
+    gap: 7px;
+    font-size: 12px;
+    flex-wrap: wrap;
+  }
+  .reportLine span:not(.badge) {
+    font-size: 11px;
+  }
+  .reportLine > svg {
+    display: none;
+  }
+  .suiteTotals {
+    gap: 9px 12px;
+    font-size: 12px;
+  }
+  .suiteTotals strong {
+    width: 100%;
+  }
+  .elapsed {
+    margin-left: 0;
+  }
+}
+.picker {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 10px 14px;
+}
+.picker > .link {
+  height: 42px;
+  white-space: nowrap;
+}
+.picker > p,
+.profileForm p,
+.methodIntro p {
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+.picker > p {
+  grid-column: 1/-1;
+}
+.picker + label {
+  margin-top: 16px;
+}
+.suiteForm .picker + label {
+  margin-top: 0;
+}
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  align-items: end;
+}
+.pair label + label {
+  margin-top: 0;
+}
+.profileForm,
+.profileFields {
+  display: grid;
+  gap: 15px;
+  min-width: 0;
+}
+.profileForm > * {
+  min-width: 0;
+}
+.profileForm label + label,
+.profileForm .actions,
+.profileForm .hint {
+  margin-top: 0;
+}
+.profileFields {
+  border-radius: 10px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  background: #f9faff;
+}
+.profileFields p {
+  margin-top: -8px;
+  overflow-wrap: anywhere;
+}
+.profileFields b {
+  font-size: 14px;
+}
+.profileForm input[readonly] {
+  background: #f6f7fc;
+  color: var(--sub);
+}
+.authBar.ready {
+  background: #eaf8f2;
+  color: #127555;
+}
+.authBar.ready .link {
+  color: #127555;
+}
+.liveSettings .authBar {
+  margin: 0;
+}
+.liveSettings .hint {
+  margin-top: 4px;
+}
+.authBar > div {
+  min-width: 0;
+}
+.methodGrid .card {
+  padding: 21px 23px;
+  gap: 11px;
+}
+.methodGrid .card .row {
+  width: 100%;
+  color: #9c9fb2;
+}
+.methodIntro {
+  display: flex;
+  gap: 14px;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.methodIntro h2 {
+  font-size: 17px;
+}
+.projectLine {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 21px;
+  border-bottom: 1px solid var(--line);
+}
+.projectLine:last-child {
+  border: 0;
+}
+.projectLine > div {
+  flex: 1;
+  min-width: 0;
+}
+.projectLine b {
+  font-size: 15px;
+  margin-right: 10px;
+  overflow-wrap: anywhere;
+}
+.projectLine > div > span {
+  font-size: 12px;
+  color: var(--muted);
+}
+.projectLine code {
+  display: block;
+  color: var(--sub);
+  font-size: 12px;
+  margin-top: 4px;
+}
+.projectLine > .btn {
+  height: 35px;
+}
+.connectionHost code {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.methodGrid .card:hover .row > svg {
+  color: var(--violet);
+}
+@media (max-width: 760px) {
+  .projectLine {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px;
+  }
+  .projectLine > div {
+    flex-basis: calc(100% - 55px);
+  }
+  .projectLine .link {
+    margin-right: auto;
+  }
+  .projectLine > .btn {
+    padding: 0 10px;
+  }
+  .methodIntro {
+    gap: 6px;
+  }
+  .methodGrid .card .row {
+    align-items: center;
+  }
+  .picker {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .picker > .link {
+    justify-self: start;
+    height: 28px;
+  }
+  .pair {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+  .profileFields {
+    padding: 12px;
+  }
+  .liveSettings .row {
+    align-items: flex-start;
+  }
+  .liveSettings .row .link {
+    justify-self: start;
+  }
+  .authBar button {
+    min-height: 32px;
+  }
+}
